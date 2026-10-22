@@ -1,5 +1,18 @@
 # 💫 About Me:
-🔭 I'm currently working on<br>LexSight — A production-ready Legal Contract Intelligence Pipeline using Python, LLMs, RAG, vector databases, and document processing for automated contract analysis and clause extraction.<br>👯 I'm looking to collaborate on<br>Data Engineering, Distributed Systems, Backend Development, AI Agents, LLM Applications, RAG Systems, and Production-grade Python projects.<br>🌱 I'm currently learning<br>Distributed Systems, Agentic AI, LLMOps, Advanced Data Engineering, and scalable AI infrastructure.<br>💬 Ask me about<br>Data Engineering, Python, Distributed Data Pipelines, Agentic AI, LLMs, RAG, Backend Development, and DSA.<br>⚡ Fun fact<br>I probably spend more time optimizing data pipelines and AI agent workflows than deciding what to eat—and yes, I still enjoy debugging distributed systems more than watching Netflix. 😄
+🔭 I'm currently building<br>
+🎬 A Movie Recommender System focused on ML, feature engineering, and personalized recommendations.
+
+🌱 Currently exploring<br>
+⚙️ Data Engineering, Cloud Infrastructure, ML Model Building & Evaluation, Feature Engineering, and Deep Learning.
+
+🤝 Open to collaborating on<br>
+🚀 Data Engineering, AI/ML, Backend Development, and LLM-powered applications.
+
+💬 Ask me about<br>
+🐍 Python, SQL, Data Pipelines, Machine Learning, RAG, and DSA.
+
+⚡ Fun fact<br>
+I love turning complex problems into working systems—and somehow, debugging feels like progress! 😄
 
 
 ## 🌐 Socials:
@@ -12,13 +25,6 @@
 ![](https://streak-stats.demolab.com/?user=Ranaiiest&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Ranaiiest&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Ranaiiest&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Ranaiiest&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
----
-[![](https://komarev.com/ghpvc/?username=Ranaiiest&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
